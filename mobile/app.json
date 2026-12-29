@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "TiKwit",
+    "slug": "tikwit",
+    "version": "0.3.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "scheme": "tikwit",
+    "backgroundColor": "#F8F3EB",
+    "ios": {
+      "bundleIdentifier": "com.jeffpoze.tikwit",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.jeffpoze.tikwit",
+      "versionCode": 1,
+      "allowBackup": false
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-sqlite",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 29
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "syncUrl": "https://nutrition-journal-sync.jeffpoze.workers.dev"
+    },
+    "icon": "./assets/icon.png"
+  }
+}
